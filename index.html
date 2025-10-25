@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FT-IV Portfolio | Riddhi Mehrotra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar-fixed" id="sidebar">
+    <h2>🌿 FT-IV Portfolio</h2>
+    <ul>
+      <li><a href="activity1.html">Activity 1</a></li>
+      <li><a href="activity2.html">Activity 2</a></li>
+      <li><a href="activity3.html">Activity 3</a></li>
+    </ul>
+    <footer>© 2025 Riddhi Mehrotra</footer>
+  </aside>
+
+  <!-- Toggle Button -->
+  <div class="toggle-btn" id="toggleBtn">☰</div>
+
+  <!-- Main Content -->
+  <div class="main-content" id="mainContent">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Renewable Energy Design Portfolio</h1>
+        <p>By <strong>Riddhi Mehrotra</strong> – Exploring Sustainable Engineering Solutions</p>
+        <a href="#activities" class="btn">Explore Activities</a>
+      </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="features">
+      <h2>My FT-IV Design Activities</h2>
+      <div class="feature-container">
+        <div class="feature-box">
+          <img src="activity1.png" alt="Activity 1">
+          <h3>Activity 1: Rooftop Solar PV System</h3>
+          <p>5 kW rooftop solar system with battery storage and grid connection for residential homes.</p>
+          <a href="activity1.html" class="btn-small">View Project</a>
+        </div>
+
+        <div class="feature-box">
+          <img src="activity2.png" alt="Activity 2">
+          <h3>Activity 2: Hybrid Solar + Wind System</h3>
+          <p>Hybrid renewable system integrating solar PV and wind power for rural health clinics.</p>
+          <a href="activity2.html" class="btn-small">View Project</a>
+        </div>
+
+        <div class="feature-box">
+          <img src="activity3.png" alt="Activity 3">
+          <h3>Activity 3: Solar Irrigation System</h3>
+          <p>Solar-powered irrigation pumping system for off-grid agricultural applications.</p>
+          <a href="activity3.html" class="btn-small">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 Riddhi Mehrotra | SRMIST | FT-IV Portfolio</p>
+    </footer>
+  </div>
+
+  <!-- JS -->
+  <script>
+    const sidebar = document.getElementById('sidebar');
+    const mainContent = document.getElementById('mainContent');
+    const toggleBtn = document.getElementById('toggleBtn');
+
+    toggleBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('collapsed');
+      mainContent.classList.toggle('expanded');
+    });
+  </script>
+
+</body>
+</html>
+
